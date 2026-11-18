@@ -24,7 +24,7 @@ I'm Karrar Hussain, a programming enthusiast passionate about C++, logical think
 |---|---|
 | Programming Language | C++ |
 | Core Concepts | Functions, Arrays, Pointers, Structures |
-| Object-Oriented Programming | Classes, Objects, Constructors, Copying, Operator Overloading |
+| Object-Oriented Programming | Classes, Objects, Encapsulation ,Inheritance|
 | Data Structures | Arrays, Vectors |
 | Algorithms | Sorting, Searching, Frequency Arrays, Prefix Sums |
 | Memory Management | Dynamic Memory Allocation |
