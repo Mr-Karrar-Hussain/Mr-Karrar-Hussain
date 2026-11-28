@@ -37,7 +37,7 @@ I'm Karrar Hussain, a programming enthusiast passionate about C++, logical think
 ### 🔹 C++ Practice
 My collection of C++ programs and fundamental programming concepts.
 
-[Explore C++ Practice Repository](https://github.com/Mr-Karrar-Hussain/Cpp-Practice)
+[Explore OOP Practice Repository](https://github.com/Mr-Karrar-Hussain/OOP.LAB)
 
 ### 🔹 LeetCode Solutions
 My journey of solving coding problems and improving problem-solving skills.
